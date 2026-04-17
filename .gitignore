@@ -1,0 +1,18 @@
+# Ignore everything by default
+*
+
+# Keep Git metadata and this file
+!.gitignore
+
+# Keep documentation project files only
+!mkdocs.yml
+!requirements.txt
+!docs/
+!docs/**
+
+# Explicitly ignore local/generated artifacts
+.DS_Store
+.venv/
+site/
+__pycache__/
+*.pyc
